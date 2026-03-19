@@ -9,6 +9,6 @@ Sabrina Noguera - 202310720
 
 ## Indice
 
-### Pith Idea
+### Pith Idea [https://github.com/Marlon136/Syntax/wiki/Prototitpo-Figma]
 ### Historias de Usuario
 ### Prototipo Figma
