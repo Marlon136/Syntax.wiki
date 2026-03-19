@@ -9,6 +9,6 @@ Sabrina Noguera - 202310720
 
 ## Indice
 
-[Pith Idea] 
-[Historias de Usuario]
-[Prototipo Figma] 
+### Pith Idea
+### Historias de Usuario
+### Prototipo Figma
