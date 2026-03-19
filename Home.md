@@ -1,4 +1,3 @@
-# Welcome to the Syntax wiki!
 # Proyecto Web - Syntax
 
 ### Grupo 8
